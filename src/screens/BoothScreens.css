@@ -138,3 +138,51 @@
   .camera-message > svg { width: 24px; height: 24px; }
   .camera-message p { font-size: 11px; }
 }
+
+@media (min-width: 768px) and (max-height: 760px) {
+  .camera-screen { gap: 8px; padding: 6px 20px 10px; }
+  .camera-screen .screen-header { gap: 10px; }
+  .camera-screen .screen-back { width: 38px; height: 38px; }
+  .camera-screen .screen-title { font-size: clamp(22px, 3.8dvh, 30px); line-height: 1; }
+  .camera-screen .screen-subtitle { margin-top: 3px; padding: 2px 8px; font-size: 10px; line-height: 1.25; }
+  .camera-layout,
+  .camera-layout-pair {
+    grid-template-columns: minmax(0, 1fr) clamp(160px, 18vw, 200px);
+    grid-template-rows: minmax(0, 1fr);
+    gap: 12px;
+    padding: 0 4px 4px 0;
+  }
+  .camera-cabin { gap: 6px; padding: 8px; }
+  .camera-cabin-label { padding-inline: 2px; line-height: 1.1; }
+  .camera-stage { padding: 5px; }
+  .camera-pose-status { font-size: 12px; line-height: 1.2; }
+  .camera-controls { gap: 8px; padding: 0 4px 2px; }
+  .camera-mirror { min-height: 36px; padding: 4px 10px; }
+  .camera-controls .doodle-button { min-height: 36px; padding-block: 4px; font-size: 1.05rem; }
+  .camera-capturing { min-height: 36px; padding: 4px 12px; font-size: 18px; }
+  .camera-photo-strip { padding: 8px; }
+  .camera-strip-heading { padding-bottom: 6px; margin-bottom: 6px; }
+  .camera-strip-heading h2 { font-size: 16px; }
+  .camera-thumbnail-grid { gap: 6px; }
+  .camera-strip-note { padding-top: 8px; font-size: 10px; }
+  .camera-layout-pair .camera-photo-strip {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    justify-self: stretch;
+  }
+  .camera-layout-pair .camera-strip-heading {
+    flex-direction: row;
+    align-items: center;
+    padding-bottom: 6px;
+    margin-bottom: 6px;
+    border-bottom: 2px dashed var(--color-ink);
+  }
+  .camera-layout-pair .camera-thumbnail-grid {
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+  }
+  .camera-layout-pair .camera-strip-note { display: flex; }
+}
